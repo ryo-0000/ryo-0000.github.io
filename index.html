@@ -1,11 +1,232 @@
+
 <!DOCTYPE html>
 <html lang="ja">
 <head>
     <meta charset="UTF-8">
-    <title>初めてのWebサイト</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Game Programmer</title>
+    <meta name="description" content="ゲームプログラマーを目指す学生のポートフォリオサイトです。">
+
+    <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
-    <h1>こんにちは！</h1>
-    <p>GitHub Pagesで作ったサイトです。</p>
+
+    <!-- ヘッダー -->
+    <header class="header">
+        <a href="#" class="logo">PORTFOLIO</a>
+
+        <nav class="navigation">
+            <a href="#about">ABOUT</a>
+            <a href="#skills">SKILLS</a>
+            <a href="#works">WORKS</a>
+            <a href="#contact">CONTACT</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- メインビジュアル -->
+        <section class="hero">
+            <div class="hero-content">
+                <p class="hero-subtitle">GAME PROGRAMMER PORTFOLIO</p>
+
+                <h1>
+                    Creating<br>
+                    New Experiences.
+                </h1>
+
+                <p class="hero-description">
+                    ゲームプログラマーを目指す学生の<br>
+                    制作実績・技術・活動を紹介するポートフォリオです。
+                </p>
+
+                <a href="#works" class="main-button">
+                    VIEW MY WORKS →
+                </a>
+            </div>
+
+            <div class="hero-number">
+                <span>01</span>
+                <p>PORTFOLIO</p>
+            </div>
+        </section>
+
+        <!-- 自己紹介 -->
+        <section id="about" class="section">
+            <div class="section-heading">
+                <p class="section-number">01 / ABOUT</p>
+                <h2>About Me</h2>
+            </div>
+
+            <div class="about-content">
+                <div class="about-profile">
+                    <div class="profile-image">
+                        PHOTO
+                    </div>
+                </div>
+
+                <div class="about-text">
+                    <h3>自己紹介</h3>
+
+                    <p>
+                        はじめまして。
+                        ゲームプログラマーを目指している学生です。
+                    </p>
+
+                    <p>
+                        Unityを中心にゲーム開発を学んでおり、
+                        ゲームシステムの設計や実装、
+                        UIの制作などに取り組んでいます。
+                    </p>
+
+                    <p>
+                        このサイトでは、これまでに制作した作品や
+                        習得した技術について紹介します。
+                    </p>
+
+                    <div class="profile-details">
+                        <p><span>NAME</span> あなたの名前</p>
+                        <p><span>OCCUPATION</span> Student</p>
+                        <p><span>GOAL</span> Game Programmer</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- スキル -->
+        <section id="skills" class="section skills-section">
+            <div class="section-heading">
+                <p class="section-number">02 / SKILLS</p>
+                <h2>Skills</h2>
+            </div>
+
+            <p class="section-description">
+                これまでの学習・制作で使用した技術を紹介します。
+            </p>
+
+            <div class="skills-grid">
+
+                <div class="skill-card">
+                    <span class="skill-category">LANGUAGE</span>
+                    <h3>C#</h3>
+                    <p>ゲームのシステムや処理の実装。</p>
+                </div>
+
+                <div class="skill-card">
+                    <span class="skill-category">ENGINE</span>
+                    <h3>Unity</h3>
+                    <p>2D・3Dゲームの開発、UI制作。</p>
+                </div>
+
+                <div class="skill-card">
+                    <span class="skill-category">WEB</span>
+                    <h3>HTML / CSS</h3>
+                    <p>Webサイトの構造とデザインの制作。</p>
+                </div>
+
+                <div class="skill-card">
+                    <span class="skill-category">VERSION CONTROL</span>
+                    <h3>Git / GitHub</h3>
+                    <p>ソースコードの管理、共同開発の基礎。</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 制作実績 -->
+        <section id="works" class="section">
+            <div class="section-heading">
+                <p class="section-number">03 / WORKS</p>
+                <h2>Works</h2>
+            </div>
+
+            <p class="section-description">
+                これまでに制作したゲームやプログラムを紹介します。
+            </p>
+
+            <div class="works-grid">
+
+                <article class="work-card">
+                    <div class="work-image">
+                        <img src="images/game01.png"
+                             alt="ゲーム作品1のスクリーンショット">
+                    </div>
+
+                    <div class="work-info">
+                        <span class="work-category">GAME DEVELOPMENT</span>
+                        <h3>作品タイトル 01</h3>
+
+                        <p>
+                            ゲームの概要や制作目的、
+                            実装した機能などを記載します。
+                        </p>
+
+                        <p class="work-tech">
+                            Unity / C#
+                        </p>
+
+                        <a href="#" class="text-link">
+                            MORE DETAILS →
+                        </a>
+                    </div>
+                </article>
+
+                <article class="work-card">
+                    <div class="work-image">
+                        <img src="images/game02.png"
+                             alt="ゲーム作品2のスクリーンショット">
+                    </div>
+
+                    <div class="work-info">
+                        <span class="work-category">GAME DEVELOPMENT</span>
+                        <h3>作品タイトル 02</h3>
+
+                        <p>
+                            作品の特徴や工夫した点、
+                            技術的な取り組みを記載します。
+                        </p>
+
+                        <p class="work-tech">
+                            Unity / C#
+                        </p>
+
+                        <a href="#" class="text-link">
+                            MORE DETAILS →
+                        </a>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- お問い合わせ -->
+        <section id="contact" class="section contact-section">
+            <div class="section-heading">
+                <p class="section-number">04 / CONTACT</p>
+                <h2>Contact</h2>
+            </div>
+
+            <p>
+                ご覧いただきありがとうございます。
+            </p>
+
+            <p>
+                お問い合わせはこちらからお願いいたします。
+            </p>
+
+            <a href="mailto:your-email@example.com"
+               class="main-button">
+                SEND EMAIL →
+            </a>
+        </section>
+
+    </main>
+
+    <!-- フッター -->
+    <footer class="footer">
+        <p>© 2026 YOUR PORTFOLIO</p>
+    </footer>
+
 </body>
 </html>
