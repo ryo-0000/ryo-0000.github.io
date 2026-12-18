@@ -1,0 +1,348 @@
+
+/* 基本設定 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #F8F8F5;
+    color: #28343D;
+    font-family: "Noto Sans JP", sans-serif;
+    line-height: 1.8;
+}
+
+/* ヘッダー */
+.header {
+    height: 80px;
+    padding: 0 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #F8F8F5;
+    border-bottom: 1px solid #E2E4E2;
+}
+
+.logo {
+    color: #28343D;
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    text-decoration: none;
+}
+
+.navigation {
+    display: flex;
+    gap: 30px;
+}
+
+.navigation a {
+    color: #52616A;
+    font-size: 13px;
+    text-decoration: none;
+    letter-spacing: 1px;
+}
+
+.navigation a:hover {
+    color: #8A9A9D;
+}
+
+/* メインビジュアル */
+.hero {
+    min-height: 620px;
+    padding: 100px 12%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #E9EDEB;
+}
+
+.hero-subtitle {
+    color: #71838A;
+    font-size: 13px;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 6vw, 72px);
+    line-height: 1.2;
+    font-weight: 600;
+    letter-spacing: -2px;
+    margin-bottom: 30px;
+}
+
+.hero-description {
+    color: #65747A;
+    margin-bottom: 35px;
+}
+
+.main-button {
+    display: inline-block;
+    padding: 13px 28px;
+    background-color: #354653;
+    color: #FFFFFF;
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.main-button:hover {
+    background-color: #71838A;
+    transform: translateY(-3px);
+}
+
+.hero-number {
+    text-align: right;
+    color: #8D9B9D;
+}
+
+.hero-number span {
+    font-size: 100px;
+    font-weight: 200;
+}
+
+.hero-number p {
+    font-size: 12px;
+    letter-spacing: 4px;
+}
+
+/* 共通セクション */
+.section {
+    padding: 110px 12%;
+}
+
+.section-heading {
+    margin-bottom: 35px;
+}
+
+.section-number {
+    color: #8A9A9D;
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+.section-heading h2 {
+    font-size: 42px;
+    font-weight: 500;
+    color: #28343D;
+}
+
+.section-description {
+    color: #78858A;
+    margin-bottom: 40px;
+}
+
+/* ABOUT */
+.about-content {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 70px;
+}
+
+.profile-image {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    background-color: #DCE2DF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #879497;
+    letter-spacing: 3px;
+}
+
+.about-text h3 {
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    margin-bottom: 18px;
+    color: #647178;
+}
+
+.profile-details {
+    margin-top: 35px;
+    border-top: 1px solid #DDE1DF;
+    padding-top: 20px;
+}
+
+.profile-details span {
+    display: inline-block;
+    width: 130px;
+    color: #8A9A9D;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+/* SKILLS */
+.skills-section {
+    background-color: #EEF0ED;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.skill-card {
+    padding: 35px;
+    background-color: #F8F8F5;
+    border: 1px solid #E2E5E2;
+}
+
+.skill-category {
+    color: #8A9A9D;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.skill-card h3 {
+    font-size: 25px;
+    margin: 12px 0;
+}
+
+.skill-card p {
+    color: #718087;
+    font-size: 14px;
+}
+
+/* WORKS */
+.works-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 35px;
+}
+
+.work-card {
+    background-color: #FFFFFF;
+    border: 1px solid #E4E6E3;
+}
+
+.work-image {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background-color: #DCE2DF;
+    overflow: hidden;
+}
+
+.work-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.work-info {
+    padding: 30px;
+}
+
+.work-category {
+    color: #8A9A9D;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.work-info h3 {
+    font-size: 22px;
+    margin: 10px 0;
+}
+
+.work-info p {
+    color: #718087;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.work-tech {
+    color: #354653 !important;
+    font-weight: bold;
+}
+
+.text-link {
+    display: inline-block;
+    color: #354653;
+    font-size: 12px;
+    letter-spacing: 1px;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+/* CONTACT */
+.contact-section {
+    background-color: #E9EDEB;
+    text-align: center;
+}
+
+.contact-section .section-heading {
+    text-align: center;
+}
+
+.contact-section p {
+    color: #718087;
+    margin-bottom: 12px;
+}
+
+.contact-section .main-button {
+    margin-top: 25px;
+}
+
+/* フッター */
+.footer {
+    padding: 25px;
+    background-color: #28343D;
+    color: #DCE2DF;
+    text-align: center;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+/* スマートフォン対応 */
+@media (max-width: 768px) {
+
+    .header {
+        height: auto;
+        padding: 20px 5%;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navigation {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        min-height: 500px;
+        padding: 80px 8%;
+    }
+
+    .hero-number {
+        display: none;
+    }
+
+    .section {
+        padding: 75px 8%;
+    }
+
+    .about-content {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .profile-image {
+        max-width: 280px;
+    }
+
+    .skills-grid,
+    .works-grid {
+        grid-template-columns: 1fr;
+    }
+}
